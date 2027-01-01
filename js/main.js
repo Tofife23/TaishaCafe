@@ -64,7 +64,7 @@ document.querySelector('#app').innerHTML = `
       <div class="location-grid">
         <article class="location-card reveal">
           <div class="card-image"><img src="${images.locationOne}" alt="Taisha — Campus, Brno" /><span class="card-number">01</span></div>
-          <div class="card-content"><div><p class="eyebrow">Brno</p><h3>Campus</h3></div><a class="circle-arrow" href="#find-us" aria-label="Zobrazit pobočku Campus">↗</a><p class="location-meta">OC Campus, Netroufalky 770, Brno<br /><span>Po–Pá 7:30–20:00 · So–Ne 8:00–20:00</span></p></div>
+          <div class="card-content"><div><p class="eyebrow">Brno</p><h3>Campus</h3></div><a class="circle-arrow" href="#find-us" aria-label="Zobrazit pobočku Campus">↗</a><p class="location-meta">OC Campus, Netroufalky 770, Brno<br /><span>Po–Pá 8:00–19:00 · So–Ne 8:30–19:00</span></p></div>
         
           </article>
         
@@ -132,7 +132,7 @@ Kávu doplňuje japonská matcha, pečlivě vybrané čaje a čerstvé dezerty i
     <section class="find-us section-pad" id="find-us">
       <div class="find-heading reveal"><p class="eyebrow">Otevírací doba a adresa</p><h2>Najdete nás<br /><em>tady</em></h2></div>
       <div class="find-list reveal reveal-delay">
-        <div class="find-row"><span class="find-number">01</span><div><h3>OC Campus, Brno</h3><p>Netroufalky 770<br />625 00 Brno</p></div><div class="find-hours"><span>Otevírací doba</span><p>Po–Pá 7:30–20:00<br />So–Ne 8:00–20:00</p></div><a class="circle-arrow" href="https://www.google.com/maps/search/?api=1&query=Taisha+OC+Campus+Netroufalky+770+Brno" target="_blank" rel="noreferrer" aria-label="Otevřít OC Campus v Google Maps">↗</a></div>
+        <div class="find-row"><span class="find-number">01</span><div><h3>OC Campus, Brno</h3><p>Netroufalky 770<br />625 00 Brno</p></div><div class="find-hours"><span>Otevírací doba</span><p>Po–Pá 8:00–19:00<br />So–Ne 8:30–19:00</p></div><a class="circle-arrow" href="https://www.google.com/maps/search/?api=1&query=Taisha+OC+Campus+Netroufalky+770+Brno" target="_blank" rel="noreferrer" aria-label="Otevřít OC Campus v Google Maps">↗</a></div>
         <div class="find-directions">
           <div class="direction-item"><span>Kudy</span><p>Z ulice Kamenice, roh mezi Raiffeisenbank a výdejními boxy</p></div>
           <div class="direction-item"><span>Parkování</span><p>Doporučujeme zaparkovat v krytém parkovišti</p></div>
@@ -200,7 +200,7 @@ Kávu doplňuje japonská matcha, pečlivě vybrané čaje a čerstvé dezerty i
 
       <p class="footer-tagline">Matcha, káva<br />a japonské dezerty.</p>
     </div>
-    <div class="footer-bottom"><span>© 2026 Taisha</span><a href="#top">Nahoru ↑</a></div>
+    <div class="footer-bottom"><span>© 2026 Taisha</span><span class="footer-wifi">Wi‑Fi zdarma · heslo: doslakava</span><a href="#top">Nahoru ↑</a></div>
   </footer>
 
   <div class="mobile-menu" aria-hidden="true"><nav><a href="../menu/">Menu</a><a href="#locations">Pobočky</a><a href="#about">O nás</a><a href="#space">Prostor</a><a href="#instagram">Instagram</a></nav></div>
